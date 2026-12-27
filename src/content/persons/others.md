@@ -6,6 +6,9 @@ bio: "その他の話題"
 order: 7
 ---
 
+## 岡山市クラブ講座プログラミングスクール
+- [将来起業できるプログラミングスクール](https://minecraftokayama.wordpress.com/)
+
 ## 神山まるごと高専公式リンク
 - [INSTAGRAM](https://www.instagram.com/kamiyama_kosen/?hl=ja)
 - [X旧Twitter](https://x.com/kamiyama_kosen)
