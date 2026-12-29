@@ -33,3 +33,26 @@ order: 7
 - [徳島新聞](https://www.topics.or.jp/list/search?fulltext=%E7%A5%9E%E5%B1%B1%E3%81%BE%E3%82%8B%E3%81%94%E3%81%A8%E9%AB%98%E5%B0%82&x=0&y=0)
 - [NHK](https://www.nhk.jp/search/?q=%E7%A5%9E%E5%B1%B1%E3%81%BE%E3%82%8B%E3%81%94%E3%81%A8%E9%AB%98%E5%B0%82)
 - [Youtube](https://www.youtube.com/results?search_query=%E7%A5%9E%E5%B1%B1%E3%81%BE%E3%82%8B%E3%81%94%E3%81%A8%E9%AB%98%E5%B0%82)
+
+
+## kids programing
+
+---
+title: "全国選抜小学生プログラミング大会岡山県大会最優秀賞"
+date: 2026-12-07
+personId: "others"
+category: "コンテスト"
+url: "https://zsjk.jp/news/okayama/8397/"
+
+description: "全国選抜小学生プログラミング大会岡山県大会最優秀賞受賞"
+---
+
+---
+title: "Okayama Tech Award For Kids優秀賞"
+date: 2026-12-09
+personId: "others"
+category: "コンテスト"
+url: "https://tinytech.jp/services/ota2026%E5%AF%A9%E6%9F%BB%E7%B5%90%E6%9E%9C/"
+
+description: "Okayama Tech Award For Kids優秀賞受賞"
+---
